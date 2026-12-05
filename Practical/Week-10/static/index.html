@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformer Model Comparison</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f4f6f9;
+            color: #222;
+        }
+        h1 { text-align: center; }
+        .panel {
+            background: white;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #0001;
+        }
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            margin: 8px 0 15px;
+        }
+        textarea { min-height: 75px; }
+        button {
+            padding: 11px 18px;
+            margin: 5px;
+            border: 0;
+            border-radius: 6px;
+            background: #2457d6;
+            color: white;
+            cursor: pointer;
+        }
+        pre {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            background: #f0f2f5;
+            padding: 12px;
+            border-radius: 6px;
+        }
+        .result { margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+<h1>Transformer Model Comparison</h1>
+<p style="text-align:center">
+    BERT vs DistilGPT-2 vs Flan-T5
+</p>
+
+<div class="panel">
+    <h2>Compare Models</h2>
+
+    <label>BERT sentence (include [MASK]):</label>
+    <input id="bertText"
+           value="The data structure that uses LIFO order is a [MASK].">
+
+    <label>Question or sentence:</label>
+    <textarea id="text">Which data structure uses LIFO order?</textarea>
+
+    <label>Optional context:</label>
+    <textarea id="context"
+              placeholder="Enter additional context (optional)"></textarea>
+
+    <button onclick="compareModels()">Compare Models</button>
+
+    <div id="compareResult" class="result"></div>
+</div>
+
+<div class="panel">
+    <h2>Golden Set Evaluation</h2>
+    <p>Evaluate all five predefined questions.</p>
+    <button onclick="runGolden()">Run Golden Evaluation</button>
+    <div id="goldenResult" class="result"></div>
+</div>
+
+<script>
+async function compareModels() {
+    const output = document.getElementById("compareResult");
+    output.innerHTML = "Processing...";
+
+    try {
+        const response = await fetch("/compare", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                bert_text: document.getElementById("bertText").value,
+                text: document.getElementById("text").value,
+                context: document.getElementById("context").value
+            })
+        });
+
+        const data = await response.json();
+
+        output.innerHTML = "<h3>Comparison Results</h3>";
+
+        for (const model of ["bert", "gpt2", "flan"]) {
+            const result = document.createElement("pre");
+            result.textContent =
+                model.toUpperCase() + " (" +
+                data[model + "_ms"] + " ms)\n" +
+                JSON.stringify(data[model], null, 2);
+            output.appendChild(result);
+        }
+    } catch (error) {
+        output.textContent = "Error: " + error.message;
+    }
+}
+
+async function runGolden() {
+    const output = document.getElementById("goldenResult");
+    output.textContent = "Running five-question evaluation...";
+
+    try {
+        const response = await fetch("/golden");
+        const data = await response.json();
+
+        output.innerHTML = "<h3>Model Scores</h3>";
+
+        const scores = document.createElement("pre");
+        scores.textContent = JSON.stringify(data.score, null, 2);
+        output.appendChild(scores);
+
+        const details = document.createElement("pre");
+        details.textContent = JSON.stringify(data.rows, null, 2);
+        output.appendChild(details);
+    } catch (error) {
+        output.textContent = "Error: " + error.message;
+    }
+}
+</script>
+
+</body>
+</html>
