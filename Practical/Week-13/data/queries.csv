@@ -1,0 +1,12 @@
+
+query_id,type,query,relevant
+Q01,factual,"Which data structure follows LIFO order?",D01
+Q02,factual,"What is the time complexity of binary search?",D03
+Q03,factual,"Which data structure follows FIFO order?",D02
+Q04,conceptual,"How does breadth first search explore graph vertices?",D09
+Q05,conceptual,"Explain how depth first search traverses a graph.",D10
+Q06,factual,"What is the worst case time complexity of quicksort?",D12
+Q07,conceptual,"How does merge sort divide and combine an array?",D11
+Q08,application,"Which data structure provides constant time indexed access?",D06
+Q09,conceptual,"How does a hash table store and retrieve key value pairs?",D13
+Q10,application,"Which algorithm technique stores solutions to overlapping subproblems?",D14

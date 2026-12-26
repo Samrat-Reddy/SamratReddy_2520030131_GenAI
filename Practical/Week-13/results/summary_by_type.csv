@@ -1,0 +1,10 @@
+method,type,P@1,Recall@3,MRR,nDCG@5,ms
+TF-IDF,factual,1.0,1.0,1.0,1.0,0.529
+TF-IDF,conceptual,1.0,1.0,1.0,1.0,0.424
+TF-IDF,application,1.0,1.0,1.0,1.0,0.412
+BM25,factual,1.0,1.0,1.0,1.0,0.071
+BM25,conceptual,1.0,1.0,1.0,1.0,0.05
+BM25,application,1.0,1.0,1.0,1.0,0.06
+SentenceTransformer,factual,0.75,1.0,0.875,0.908,7.754
+SentenceTransformer,conceptual,1.0,1.0,1.0,1.0,6.283
+SentenceTransformer,application,1.0,1.0,1.0,1.0,4.777

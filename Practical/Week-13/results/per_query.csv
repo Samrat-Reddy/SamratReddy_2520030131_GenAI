@@ -1,0 +1,31 @@
+method,query_id,type,query,top3,relevant,ms,P@1,Recall@3,MRR,nDCG@5
+TF-IDF,Q01,factual,Which data structure follows LIFO order?,D01 D02 D07,D01,0.714400001015747,1,1.0,1.0,1.0
+TF-IDF,Q02,factual,What is the time complexity of binary search?,D03 D04 D12,D03,0.5184000001463573,1,1.0,1.0,1.0
+TF-IDF,Q03,factual,Which data structure follows FIFO order?,D02 D01 D07,D02,0.44580000030691735,1,1.0,1.0,1.0
+TF-IDF,Q04,conceptual,How does breadth first search explore graph vertices?,D09 D15 D10,D09,0.42690000009315554,1,1.0,1.0,1.0
+TF-IDF,Q05,conceptual,Explain how depth first search traverses a graph.,D10 D09 D15,D10,0.43819999882543925,1,1.0,1.0,1.0
+TF-IDF,Q06,factual,What is the worst case time complexity of quicksort?,D12 D04 D03,D12,0.43560000085562933,1,1.0,1.0,1.0
+TF-IDF,Q07,conceptual,How does merge sort divide and combine an array?,D11 D06,D11,0.4177999999228632,1,1.0,1.0,1.0
+TF-IDF,Q08,application,Which data structure provides constant time indexed access?,D06 D02 D01,D06,0.4078999991179444,1,1.0,1.0,1.0
+TF-IDF,Q09,conceptual,How does a hash table store and retrieve key value pairs?,D13,D13,0.4138000003877096,1,1.0,1.0,1.0
+TF-IDF,Q10,application,Which algorithm technique stores solutions to overlapping subproblems?,D14 D03 D11,D14,0.4168999985267874,1,1.0,1.0,1.0
+BM25,Q01,factual,Which data structure follows LIFO order?,D01 D02 D07,D01,0.09959999988495838,1,1.0,1.0,1.0
+BM25,Q02,factual,What is the time complexity of binary search?,D03 D04 D12,D03,0.07059999916236848,1,1.0,1.0,1.0
+BM25,Q03,factual,Which data structure follows FIFO order?,D02 D01 D07,D02,0.05210000017541461,1,1.0,1.0,1.0
+BM25,Q04,conceptual,How does breadth first search explore graph vertices?,D09 D15 D10,D09,0.049899999794433825,1,1.0,1.0,1.0
+BM25,Q05,conceptual,Explain how depth first search traverses a graph.,D10 D09 D15,D10,0.0394000016967766,1,1.0,1.0,1.0
+BM25,Q06,factual,What is the worst case time complexity of quicksort?,D12 D04 D03,D12,0.06120000034570694,1,1.0,1.0,1.0
+BM25,Q07,conceptual,How does merge sort divide and combine an array?,D11 D06,D11,0.049899999794433825,1,1.0,1.0,1.0
+BM25,Q08,application,Which data structure provides constant time indexed access?,D06 D02 D07,D06,0.07079999886627775,1,1.0,1.0,1.0
+BM25,Q09,conceptual,How does a hash table store and retrieve key value pairs?,D13,D13,0.06129999928816687,1,1.0,1.0,1.0
+BM25,Q10,application,Which algorithm technique stores solutions to overlapping subproblems?,D14 D03 D11,D14,0.04930000068270601,1,1.0,1.0,1.0
+SentenceTransformer,Q01,factual,Which data structure follows LIFO order?,D01 D08 D02,D01,9.912999999869498,1,1.0,1.0,1.0
+SentenceTransformer,Q02,factual,What is the time complexity of binary search?,D03 D04 D08,D03,7.486500000595697,1,1.0,1.0,1.0
+SentenceTransformer,Q03,factual,Which data structure follows FIFO order?,D01 D02 D10,D02,7.265000000188593,0,1.0,0.5,0.6309297535714575
+SentenceTransformer,Q04,conceptual,How does breadth first search explore graph vertices?,D09 D10 D15,D09,7.966900000610622,1,1.0,1.0,1.0
+SentenceTransformer,Q05,conceptual,Explain how depth first search traverses a graph.,D10 D09 D08,D10,7.353799999691546,1,1.0,1.0,1.0
+SentenceTransformer,Q06,factual,What is the worst case time complexity of quicksort?,D12 D04 D11,D12,6.353099999614642,1,1.0,1.0,1.0
+SentenceTransformer,Q07,conceptual,How does merge sort divide and combine an array?,D11 D06 D12,D11,4.963499999576015,1,1.0,1.0,1.0
+SentenceTransformer,Q08,application,Which data structure provides constant time indexed access?,D06 D13 D05,D06,4.9552999989828095,1,1.0,1.0,1.0
+SentenceTransformer,Q09,conceptual,How does a hash table store and retrieve key value pairs?,D13 D08 D06,D13,4.847899999731453,1,1.0,1.0,1.0
+SentenceTransformer,Q10,application,Which algorithm technique stores solutions to overlapping subproblems?,D14 D03 D11,D14,4.597900000590016,1,1.0,1.0,1.0

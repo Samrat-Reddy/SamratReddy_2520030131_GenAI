@@ -1,0 +1,17 @@
+
+doc_id,text
+D01,"A stack is a linear data structure that follows Last In First Out (LIFO). Insertion is performed using push and deletion using pop. The most recently inserted element is removed first."
+D02,"A queue is a linear data structure that follows First In First Out (FIFO). Enqueue inserts elements at the rear and dequeue removes elements from the front."
+D03,"Binary search is an efficient searching algorithm for sorted arrays. It repeatedly divides the search interval into half and has O(log n) time complexity."
+D04,"Linear search checks each element sequentially until the target is found or the list ends. Its worst case time complexity is O(n)."
+D05,"A linked list consists of nodes where each node stores data and a pointer to the next node. It supports dynamic memory allocation and efficient insertion and deletion."
+D06,"An array stores elements in contiguous memory locations and supports constant time O(1) indexed access. Insertion in the middle may require shifting elements."
+D07,"A binary tree is a hierarchical data structure in which each node has at most two children called left and right. Tree traversal includes inorder preorder and postorder."
+D08,"A binary search tree maintains ordered keys. Values smaller than a node are placed in its left subtree and larger values in its right subtree."
+D09,"Breadth First Search (BFS) explores a graph level by level using a queue. It visits neighbouring vertices before moving to the next level."
+D10,"Depth First Search (DFS) explores a graph as deeply as possible before backtracking. It can be implemented using recursion or an explicit stack."
+D11,"Merge sort is a divide and conquer sorting algorithm. It divides an array into halves, sorts them recursively and merges the results. Its time complexity is O(n log n)."
+D12,"Quicksort selects a pivot and partitions elements around it. Its average time complexity is O(n log n), while its worst case complexity is O(n squared)."
+D13,"A hash table stores key value pairs using a hash function to calculate an index. Average search insertion and deletion take O(1) time."
+D14,"Dynamic programming solves problems by breaking them into overlapping subproblems and storing their results using memoization or tabulation."
+D15,"A graph consists of vertices and edges. Graphs can be directed or undirected and may represent networks, relationships and paths."
